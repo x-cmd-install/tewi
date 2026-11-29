@@ -46,12 +46,12 @@ Total: **29,675** lines of code across **134** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 2 | 0 | 0 | 0 | 133 |
-| last60d | 2026-09-29 | 3 | 6 | 0 | 2 | 0 | 172 |
-| 90d | 2026-08-30 | 4 | 9 | 0 | 2 | 0 | 210 |
-| last180d | 2026-06-01 | 7 | 14 | 0 | 3 | 0 | 233 |
-| 360d | 2025-12-03 | 12 | 34 | 0 | 30 | 0 | 390 |
-| last720d | 2024-12-08 | 22 | 77 | 0 | 54 | 0 | 585 |
+| 30d | 2026-10-30 | 2 | 2 | 0 | 0 | 0 | 93 |
+| last60d | 2026-09-30 | 3 | 6 | 0 | 2 | 0 | 157 |
+| 90d | 2026-08-31 | 4 | 9 | 0 | 2 | 0 | 202 |
+| last180d | 2026-06-02 | 7 | 14 | 0 | 3 | 0 | 233 |
+| 360d | 2025-12-04 | 12 | 32 | 0 | 30 | 0 | 348 |
+| last720d | 2024-12-09 | 22 | 76 | 0 | 54 | 0 | 584 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for tewi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:45:46Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:23:49Z._
