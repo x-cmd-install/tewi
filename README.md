@@ -36,22 +36,22 @@ Total: **29,675** lines of code across **134** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 200 · **Forks**: 3 · **Open issues**: 94 · **Contributors**: 3
+- **Stars**: 200 · **Forks**: 3 · **Open issues**: 95 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 91 · **Open PRs**: 0 · **Closed issues**: 93 · **Open issues**: 1 · **Commits**: 748
+- **Releases**: 29 · **Merged PRs**: 91 · **Open PRs**: 0 · **Closed issues**: 93 · **Open issues**: 2 · **Commits**: 748
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 1 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 4 | 4 | 0 | 1 | 1 | 0 |
-| 90d | 2026-09-07 | 5 | 9 | 0 | 2 | 1 | 0 |
-| last180d | 2026-06-09 | 8 | 14 | 0 | 3 | 1 | 0 |
-| 360d | 2025-12-11 | 12 | 20 | 0 | 19 | 1 | 0 |
-| last720d | 2024-12-16 | 23 | 76 | 0 | 54 | 1 | 580 |
+| 30d | 2026-11-08 | 1 | 1 | 0 | 0 | 2 | 87 |
+| last60d | 2026-10-09 | 4 | 4 | 0 | 1 | 2 | 159 |
+| 90d | 2026-09-09 | 5 | 9 | 0 | 2 | 2 | 204 |
+| last180d | 2026-06-11 | 8 | 14 | 0 | 3 | 2 | 234 |
+| 360d | 2025-12-13 | 12 | 19 | 0 | 17 | 2 | 291 |
+| last720d | 2024-12-18 | 23 | 76 | 0 | 54 | 2 | 580 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for tewi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:40:15Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:13:32Z._
