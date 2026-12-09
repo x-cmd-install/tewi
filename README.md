@@ -46,12 +46,16 @@ Total: **29,675** lines of code across **134** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 1 | 0 | 0 | 2 | 87 |
-| last60d | 2026-10-09 | 4 | 4 | 0 | 1 | 2 | 159 |
-| 90d | 2026-09-09 | 5 | 9 | 0 | 2 | 2 | 204 |
-| last180d | 2026-06-11 | 8 | 14 | 0 | 3 | 2 | 234 |
-| 360d | 2025-12-13 | 12 | 19 | 0 | 17 | 2 | 291 |
-| last720d | 2024-12-18 | 23 | 76 | 0 | 54 | 2 | 580 |
+| 30d | 2026-11-09 | 1 | 1 | 0 | 0 | 2 | 87 |
+| last60d | 2026-10-10 | 4 | 3 | 0 | 1 | 2 | 159 |
+| 90d | 2026-09-10 | 5 | 9 | 0 | 2 | 2 | 204 |
+| last180d | 2026-06-12 | 8 | 14 | 0 | 3 | 2 | 234 |
+| 360d | 2025-12-14 | 12 | 19 | 0 | 16 | 2 | 291 |
+| last720d | 2024-12-19 | 23 | 76 | 0 | 54 | 2 | 580 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/tewi). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -62,4 +66,4 @@ Install metadata for tewi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:13:32Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:17:50Z._
