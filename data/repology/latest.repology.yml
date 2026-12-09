@@ -1,23 +1,23 @@
+- repo: pypi
+  srcname: tewi-torrent
+  binname: tewi-torrent
+  visiblename: tewi-torrent
+  version: 5.0.0
+  origversion: null
+  status: newest
+  summary: Text-based interface for BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent)
 - repo: aur
   srcname: tewi
   binname: tewi
   visiblename: tewi
-  version: 4.0.0
-  origversion: 4.0.0-2
+  version: 5.0.0
+  origversion: 5.0.0-1
   status: newest
   summary: Text-based interface for BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent)
   maintainers:
     - dominiquini@aur
   licenses:
     - GPL-3.0-or-later
-- repo: pypi
-  srcname: tewi-torrent
-  binname: tewi-torrent
-  visiblename: tewi-torrent
-  version: 4.0.0
-  origversion: null
-  status: newest
-  summary: Text-based interface for BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent)
 - repo: pypi
   srcname: tewi-transmission
   binname: tewi-transmission
