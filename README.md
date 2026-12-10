@@ -14,11 +14,11 @@ x install tewi
 
 ## Code insight
 
-Total: **29,675** lines of code across **134** files in the top 5 languages.
+Total: **30,516** lines of code across **136** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 29,275 | 1,403 | 6,029 | 127 |
+| Python | 30,116 | 1,438 | 6,202 | 129 |
 | Yaml | 167 | 9 | 10 | 1 |
 | Toml | 116 | 7 | 18 | 3 |
 | Makefile | 67 | 7 | 30 | 1 |
@@ -32,7 +32,7 @@ Total: **29,675** lines of code across **134** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.0.0` (2026-11-30)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
@@ -40,22 +40,18 @@ Total: **29,675** lines of code across **134** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 91 · **Open PRs**: 0 · **Closed issues**: 93 · **Open issues**: 2 · **Commits**: 748
+- **Releases**: 29 · **Merged PRs**: 91 · **Open PRs**: 0 · **Closed issues**: 94 · **Open issues**: 1 · **Commits**: 753
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 1 | 0 | 0 | 2 | 87 |
-| last60d | 2026-10-10 | 4 | 3 | 0 | 1 | 2 | 159 |
-| 90d | 2026-09-10 | 5 | 9 | 0 | 2 | 2 | 204 |
-| last180d | 2026-06-12 | 8 | 14 | 0 | 3 | 2 | 234 |
-| 360d | 2025-12-14 | 12 | 19 | 0 | 16 | 2 | 291 |
-| last720d | 2024-12-19 | 23 | 76 | 0 | 54 | 2 | 580 |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/tewi). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+| 30d | 2026-11-10 | 1 | 1 | 0 | 1 | 1 | 92 |
+| last60d | 2026-10-11 | 4 | 3 | 0 | 2 | 1 | 164 |
+| 90d | 2026-09-11 | 5 | 9 | 0 | 3 | 1 | 209 |
+| last180d | 2026-06-13 | 8 | 14 | 0 | 4 | 1 | 239 |
+| 360d | 2025-12-15 | 12 | 18 | 0 | 14 | 1 | 296 |
+| last720d | 2024-12-20 | 23 | 76 | 0 | 55 | 1 | 585 |
 
 ## Improve this data
 
@@ -66,4 +62,4 @@ Install metadata for tewi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:17:50Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:24:37Z._
