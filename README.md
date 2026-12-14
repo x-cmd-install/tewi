@@ -14,15 +14,15 @@ x install tewi
 
 ## Code insight
 
-Total: **31,455** lines of code across **139** files in the top 5 languages.
+Total: **31,528** lines of code across **142** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 31,055 | 1,465 | 6,413 | 132 |
-| Yaml | 167 | 9 | 10 | 1 |
+| Yaml | 218 | 14 | 16 | 2 |
 | Toml | 116 | 7 | 18 | 3 |
-| Makefile | 67 | 7 | 30 | 1 |
-| Sh | 47 | 15 | 31 | 2 |
+| Makefile | 84 | 10 | 35 | 1 |
+| Sh | 52 | 25 | 34 | 4 |
 
 ## Source
 
@@ -40,18 +40,22 @@ Total: **31,455** lines of code across **139** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 91 · **Open PRs**: 0 · **Closed issues**: 95 · **Open issues**: 0 · **Commits**: 762
+- **Releases**: 30 · **Merged PRs**: 91 · **Open PRs**: 0 · **Closed issues**: 95 · **Open issues**: 0 · **Commits**: 764
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 1 | 0 | 2 | 0 | 101 |
-| last60d | 2026-10-14 | 5 | 3 | 0 | 3 | 0 | 155 |
-| 90d | 2026-09-14 | 6 | 9 | 0 | 4 | 0 | 190 |
-| last180d | 2026-06-16 | 9 | 13 | 0 | 5 | 0 | 243 |
-| 360d | 2025-12-18 | 12 | 16 | 0 | 14 | 0 | 298 |
-| last720d | 2024-12-23 | 24 | 76 | 0 | 56 | 0 | 594 |
+| 30d | 2026-11-14 | 2 | 1 | 0 | 2 | 0 | 103 |
+| last60d | 2026-10-15 | 5 | 3 | 0 | 3 | 0 | 157 |
+| 90d | 2026-09-15 | 6 | 9 | 0 | 4 | 0 | 192 |
+| last180d | 2026-06-17 | 9 | 13 | 0 | 5 | 0 | 245 |
+| 360d | 2025-12-19 | 12 | 16 | 0 | 14 | 0 | 300 |
+| last720d | 2024-12-24 | 24 | 76 | 0 | 56 | 0 | 596 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/tewi). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -62,4 +66,4 @@ Install metadata for tewi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:26:06Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:11:37Z._
