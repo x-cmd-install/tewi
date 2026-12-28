@@ -42,3 +42,15 @@
     - GPL-3.0
   categories:
     - Networking/File transfer
+- repo: vaur
+  srcname: tewi
+  binname: tewi
+  visiblename: tewi
+  version: 6.0.0
+  origversion: 6.0.0-1
+  status: newest
+  summary: Text-based interface for BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent)
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - GPL-3.0-or-later
